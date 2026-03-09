@@ -1,0 +1,983 @@
+{
+  "started_ts": 1772212067.1903317,
+  "phases": [
+    {
+      "summary": {
+        "label": "to_1_first",
+        "target_mps": 1.0,
+        "samples": 50,
+        "valid_speeds": 50,
+        "min": 0.0,
+        "max": 0.9,
+        "avg": 0.5426,
+        "last": 0.85,
+        "source_last": "PI",
+        "pi_fresh_ratio": 1.0,
+        "reached_0_8": true,
+        "reached_0_6": true
+      },
+      "samples": [
+        {
+          "t_rel": 0.0,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 0.101,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 0.201,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 0.301,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 0.401,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 0.501,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 0.601,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 0.701,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 0.801,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 0.901,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 1.001,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 1.101,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 1.201,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 1.301,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 1.402,
+          "speed_mps": 0.35,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 1.502,
+          "speed_mps": 0.5,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 1.602,
+          "speed_mps": 0.74,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 1.702,
+          "speed_mps": 0.84,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 1.802,
+          "speed_mps": 0.61,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 1.902,
+          "speed_mps": 0.83,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 2.002,
+          "speed_mps": 0.75,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 2.102,
+          "speed_mps": 0.88,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 2.202,
+          "speed_mps": 0.76,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 2.302,
+          "speed_mps": 0.69,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 2.402,
+          "speed_mps": 0.78,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 2.502,
+          "speed_mps": 0.74,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 2.602,
+          "speed_mps": 0.75,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 2.703,
+          "speed_mps": 0.8,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 2.803,
+          "speed_mps": 0.74,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 2.903,
+          "speed_mps": 0.71,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 3.003,
+          "speed_mps": 0.69,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 3.103,
+          "speed_mps": 0.83,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 3.203,
+          "speed_mps": 0.76,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 3.303,
+          "speed_mps": 0.77,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 3.403,
+          "speed_mps": 0.72,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 3.503,
+          "speed_mps": 0.9,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 3.603,
+          "speed_mps": 0.81,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 3.703,
+          "speed_mps": 0.78,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 3.803,
+          "speed_mps": 0.75,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 3.904,
+          "speed_mps": 0.74,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 4.004,
+          "speed_mps": 0.88,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 4.104,
+          "speed_mps": 0.77,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 4.204,
+          "speed_mps": 0.78,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 4.304,
+          "speed_mps": 0.77,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 4.404,
+          "speed_mps": 0.77,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 4.504,
+          "speed_mps": 0.74,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 4.604,
+          "speed_mps": 0.79,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 4.704,
+          "speed_mps": 0.8,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 4.804,
+          "speed_mps": 0.76,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 4.904,
+          "speed_mps": 0.85,
+          "control_source": "PI",
+          "pi_fresh": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "label": "to_0",
+        "target_mps": 0.0,
+        "samples": 50,
+        "valid_speeds": 50,
+        "min": 0.0,
+        "max": 0.9,
+        "avg": 0.0844,
+        "last": 0.0,
+        "source_last": "PI",
+        "pi_fresh_ratio": 1.0,
+        "tail_avg": 0.0,
+        "tail_below_0_2": true
+      },
+      "samples": [
+        {
+          "t_rel": 5.005,
+          "speed_mps": 0.9,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 5.105,
+          "speed_mps": 0.75,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 5.205,
+          "speed_mps": 0.55,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 5.305,
+          "speed_mps": 0.43,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 5.405,
+          "speed_mps": 0.45,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 5.505,
+          "speed_mps": 0.36,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 5.605,
+          "speed_mps": 0.18,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 5.705,
+          "speed_mps": 0.12,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 5.805,
+          "speed_mps": 0.12,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 5.906,
+          "speed_mps": 0.12,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 6.006,
+          "speed_mps": 0.12,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 6.106,
+          "speed_mps": 0.12,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 6.206,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 6.306,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 6.406,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 6.506,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 6.606,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 6.706,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 6.806,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 6.906,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 7.007,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 7.107,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 7.207,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 7.307,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 7.407,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 7.507,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 7.607,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 7.707,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 7.807,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 7.907,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 8.007,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 8.108,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 8.21,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 8.31,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 8.41,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 8.51,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 8.61,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 8.71,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 8.81,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 8.911,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 9.011,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 9.111,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 9.211,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 9.311,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 9.411,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 9.511,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 9.611,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 9.711,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 9.811,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 9.911,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "label": "to_1_second",
+        "target_mps": 1.0,
+        "samples": 50,
+        "valid_speeds": 50,
+        "min": 0.0,
+        "max": 0.0,
+        "avg": 0.0,
+        "last": 0.0,
+        "source_last": "PI",
+        "pi_fresh_ratio": 1.0,
+        "reached_0_8": false,
+        "reached_0_6": false
+      },
+      "samples": [
+        {
+          "t_rel": 10.012,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 10.112,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 10.212,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 10.312,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 10.412,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 10.512,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 10.612,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 10.712,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 10.812,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 10.912,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 11.012,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 11.112,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 11.212,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 11.313,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 11.413,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 11.513,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 11.613,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 11.713,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 11.813,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 11.913,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 12.013,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 12.113,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 12.213,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 12.313,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 12.413,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 12.513,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 12.614,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 12.714,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 12.814,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 12.914,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 13.014,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 13.114,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 13.214,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 13.314,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 13.414,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 13.514,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 13.614,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 13.714,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 13.814,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 13.914,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 14.015,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 14.115,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 14.215,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 14.315,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 14.415,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 14.515,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 14.615,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 14.715,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 14.815,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        },
+        {
+          "t_rel": 14.915,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true
+        }
+      ]
+    }
+  ],
+  "final": {
+    "stats": {
+      "tx_frames_ok": 826,
+      "tx_errors": 0,
+      "rx_frames_ok": 1651,
+      "rx_crc_errors": 0,
+      "rx_parse_drops": 0
+    },
+    "telemetry": {
+      "status_flags": 25,
+      "ready": true,
+      "estop_active": false,
+      "failsafe_active": false,
+      "pi_fresh": true,
+      "control_source": "PI",
+      "overspeed_active": false,
+      "speed_mps": 0.0,
+      "steer_deg": 0.09,
+      "brake_applied_pct": 0,
+      "raw_speed_centi_mps": 0,
+      "raw_steer_centi_deg": 9,
+      "rx_monotonic_s": 6571.730184822
+    }
+  }
+}

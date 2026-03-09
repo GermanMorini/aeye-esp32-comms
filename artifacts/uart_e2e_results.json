@@ -1,0 +1,699 @@
+{
+  "started_ts": 1772211575.8533895,
+  "esp32_host": "esp32-salus.local",
+  "uart_port": "/dev/serial0",
+  "steps": [
+    {
+      "step": "baseline_safe",
+      "hold_s": 1.0,
+      "snapshot": {
+        "ts": 1772211546.0982761,
+        "desired": {
+          "drive_enabled": false,
+          "estop": false,
+          "steer_pct": 0,
+          "speed_mps": 0.0,
+          "brake_pct": 0,
+          "max_speed_mps": 12.0
+        },
+        "telemetry": {
+          "status_flags": 9,
+          "ready": true,
+          "estop_active": false,
+          "failsafe_active": false,
+          "pi_fresh": true,
+          "control_source": "NONE",
+          "overspeed_active": false,
+          "speed_mps": 0.0,
+          "steer_deg": 0.09,
+          "brake_applied_pct": 0,
+          "raw_speed_centi_mps": 0,
+          "raw_steer_centi_deg": 9,
+          "rx_monotonic_s": 6034.090132133
+        },
+        "stats": {
+          "tx_frames_ok": 141,
+          "tx_errors": 0,
+          "rx_frames_ok": 276,
+          "rx_crc_errors": 0,
+          "rx_parse_drops": 0
+        }
+      },
+      "esp32_logs_immediate": [
+        "1772211544.376 [PI][STATUS] driver=READY lastFrame=7ms verFlags=0x20 steer=0 speedCmd=0.00m/s brake=0 estop=N drive=N ok=54 crcErr=0 malformed=0 verErr=0",
+        "1772211544.401 [SPID] state{init=Y en=Y fb=N failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211544.418 [SPID] state{init=Y en=Y fb=N failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211544.431 [SPD][STATUS] source=hall driver=READY speed=0.00km/h 0.00m/s rpm=0.0 hall=0b100 ageUs=397552146 periodUs=14 ok=20550 invState=530642 invJump=0 isr=551193 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211544.682 [SPID] state{init=Y en=Y fb=N failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211544.698 [SPD][STATUS] source=hall driver=READY speed=0.00km/h 0.00m/s rpm=0.0 hall=0b100 ageUs=397823674 periodUs=14 ok=20550 invState=530642 invJump=0 isr=551193 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}"
+      ],
+      "esp32_logs_after_hold": [
+        "1772211545.782 [PI][STATUS] driver=READY lastFrame=7ms verFlags=0x20 steer=0 speedCmd=0.00m/s brake=0 estop=N drive=N ok=124 crcErr=0 malformed=0 verErr=0",
+        "1772211545.979 [SPID] state{init=Y en=Y fb=N failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211545.996 [SPD][STATUS] source=hall driver=READY speed=0.00km/h 0.00m/s rpm=0.0 hall=0b100 ageUs=399120717 periodUs=14 ok=20550 invState=530642 invJump=0 isr=551193 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}"
+      ]
+    },
+    {
+      "step": "drive_on",
+      "hold_s": 1.0,
+      "snapshot": {
+        "ts": 1772211547.898644,
+        "desired": {
+          "drive_enabled": true,
+          "estop": false,
+          "steer_pct": 0,
+          "speed_mps": 0.0,
+          "brake_pct": 0,
+          "max_speed_mps": 12.0
+        },
+        "telemetry": {
+          "status_flags": 25,
+          "ready": true,
+          "estop_active": false,
+          "failsafe_active": false,
+          "pi_fresh": true,
+          "control_source": "PI",
+          "overspeed_active": false,
+          "speed_mps": 0.0,
+          "steer_deg": 0.09,
+          "brake_applied_pct": 0,
+          "raw_speed_centi_mps": 0,
+          "raw_steer_centi_deg": 9,
+          "rx_monotonic_s": 6035.897429335
+        },
+        "stats": {
+          "tx_frames_ok": 231,
+          "tx_errors": 0,
+          "rx_frames_ok": 457,
+          "rx_crc_errors": 0,
+          "rx_parse_drops": 0
+        }
+      },
+      "esp32_logs_immediate": [
+        "1772211546.245 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211546.264 [PI][STATUS] driver=READY lastFrame=11ms verFlags=0x22 steer=0 speedCmd=0.00m/s brake=0 estop=N drive=Y ok=148 crcErr=0 malformed=0 verErr=0",
+        "1772211546.279 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211546.294 [SPD][STATUS] source=hall driver=READY speed=0.00km/h 0.00m/s rpm=0.0 hall=0b100 ageUs=399420404 periodUs=14 ok=20550 invState=530642 invJump=0 isr=551193 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211546.504 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}"
+      ],
+      "esp32_logs_after_hold": [
+        "1772211547.581 [PI][STATUS] driver=READY lastFrame=6ms verFlags=0x22 steer=0 speedCmd=0.00m/s brake=0 estop=N drive=Y ok=214 crcErr=0 malformed=0 verErr=0",
+        "1772211547.590 [SPD][STATUS] source=hall driver=READY speed=0.00km/h 0.00m/s rpm=0.0 hall=0b100 ageUs=400715329 periodUs=14 ok=20550 invState=530642 invJump=0 isr=551193 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211547.803 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211547.856 [SPD][STATUS] source=hall driver=READY speed=0.00km/h 0.00m/s rpm=0.0 hall=0b100 ageUs=400980076 periodUs=14 ok=20550 invState=530642 invJump=0 isr=551193 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}"
+      ]
+    },
+    {
+      "step": "speed_0_80",
+      "hold_s": 2.0,
+      "snapshot": {
+        "ts": 1772211550.6989837,
+        "desired": {
+          "drive_enabled": true,
+          "estop": false,
+          "steer_pct": 0,
+          "speed_mps": 0.8,
+          "brake_pct": 0,
+          "max_speed_mps": 12.0
+        },
+        "telemetry": {
+          "status_flags": 25,
+          "ready": true,
+          "estop_active": false,
+          "failsafe_active": false,
+          "pi_fresh": true,
+          "control_source": "PI",
+          "overspeed_active": false,
+          "speed_mps": 0.5,
+          "steer_deg": -1.49,
+          "brake_applied_pct": 0,
+          "raw_speed_centi_mps": 50,
+          "raw_steer_centi_deg": -149,
+          "rx_monotonic_s": 6038.708857455
+        },
+        "stats": {
+          "tx_frames_ok": 371,
+          "tx_errors": 0,
+          "rx_frames_ok": 738,
+          "rx_crc_errors": 0,
+          "rx_parse_drops": 0
+        }
+      },
+      "esp32_logs_immediate": [
+        "1772211547.920 [PI][STATUS] driver=READY lastFrame=8ms verFlags=0x22 steer=0 speedCmd=0.00m/s brake=0 estop=N drive=Y ok=231 crcErr=0 malformed=0 verErr=0",
+        "1772211547.944 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.80m/s target=0.06m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.06m/s p=0.62 i=0.00 d=0.00 unsat=0.63 sat=0.63 ffBase=0.0% ffDelta=0.6% ffPre=0.6% ffAct=N overErr=0.00 throttle=0.6% throttleRaw=0.6% throttleFilt=0.6% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=1168 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211548.090 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.80m/s target=0.25m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.25m/s p=2.54 i=0.04 d=0.00 unsat=2.58 sat=2.58 ffBase=31.6% ffDelta=2.6% ffPre=34.2% ffAct=Y overErr=0.00 throttle=3.5% throttleRaw=34.2% throttleFilt=3.5% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=1073 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211548.118 [SPD][STATUS] source=hall driver=READY speed=0.00km/h 0.00m/s rpm=0.0 hall=0b100 ageUs=401240114 periodUs=14 ok=20550 invState=530642 invJump=0 isr=551193 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211548.324 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.80m/s target=0.77m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.77m/s p=7.68 i=0.32 d=0.00 unsat=8.00 sat=8.00 ffBase=34.8% ffDelta=8.0% ffPre=42.8% ffAct=Y overErr=0.00 throttle=11.2% throttleRaw=42.8% throttleFilt=11.2% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=816 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}"
+      ],
+      "esp32_logs_after_hold": [
+        "1772211550.404 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.80m/s target=0.80m/s speedRaw=0.50m/s speedFilt=0.55m/s err=0.25m/s p=2.46 i=2.42 d=0.00 unsat=4.88 sat=4.88 ffBase=35.0% ffDelta=4.9% ffPre=39.9% ffAct=Y overErr=0.00 throttle=39.9% throttleRaw=39.9% throttleFilt=39.9% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211550.424 [PI][STATUS] driver=READY lastFrame=11ms verFlags=0x22 steer=0 speedCmd=0.80m/s brake=0 estop=N drive=Y ok=356 crcErr=0 malformed=0 verErr=0",
+        "1772211550.455 [SPD][STATUS] source=hall driver=READY speed=2.68km/h 0.74m/s rpm=315.9 hall=0b110 ageUs=4150 periodUs=7913 ok=20669 invState=534159 invJump=0 isr=554829 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211550.659 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.80m/s target=0.80m/s speedRaw=0.62m/s speedFilt=0.60m/s err=0.20m/s p=1.99 i=2.52 d=0.00 unsat=4.51 sat=4.51 ffBase=35.0% ffDelta=4.5% ffPre=39.5% ffAct=Y overErr=0.00 throttle=39.5% throttleRaw=39.5% throttleFilt=39.5% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}"
+      ]
+    },
+    {
+      "step": "steer_30",
+      "hold_s": 1.5,
+      "snapshot": {
+        "ts": 1772211552.9993274,
+        "desired": {
+          "drive_enabled": true,
+          "estop": false,
+          "steer_pct": 30,
+          "speed_mps": 0.8,
+          "brake_pct": 0,
+          "max_speed_mps": 12.0
+        },
+        "telemetry": {
+          "status_flags": 25,
+          "ready": true,
+          "estop_active": false,
+          "failsafe_active": false,
+          "pi_fresh": true,
+          "control_source": "PI",
+          "overspeed_active": false,
+          "speed_mps": 0.55,
+          "steer_deg": 9.76,
+          "brake_applied_pct": 0,
+          "raw_speed_centi_mps": 55,
+          "raw_steer_centi_deg": 976,
+          "rx_monotonic_s": 6041.018985627
+        },
+        "stats": {
+          "tx_frames_ok": 486,
+          "tx_errors": 0,
+          "rx_frames_ok": 969,
+          "rx_crc_errors": 0,
+          "rx_parse_drops": 0
+        }
+      },
+      "esp32_logs_immediate": [
+        "1772211550.720 [PI][STATUS] driver=READY lastFrame=8ms verFlags=0x22 steer=0 speedCmd=0.80m/s brake=0 estop=N drive=Y ok=371 crcErr=0 malformed=0 verErr=0",
+        "1772211550.749 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.80m/s target=0.80m/s speedRaw=0.57m/s speedFilt=0.57m/s err=0.23m/s p=2.33 i=2.55 d=0.00 unsat=4.88 sat=4.88 ffBase=35.0% ffDelta=4.9% ffPre=39.9% ffAct=Y overErr=0.00 throttle=39.9% throttleRaw=39.9% throttleFilt=39.9% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211550.755 [SPD][STATUS] source=hall driver=READY speed=1.73km/h 0.48m/s rpm=204.0 hall=0b010 ageUs=6084 periodUs=12252 ok=20698 invState=534326 invJump=0 isr=555025 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211550.924 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.80m/s target=0.80m/s speedRaw=0.64m/s speedFilt=0.60m/s err=0.20m/s p=1.96 i=2.64 d=0.00 unsat=4.59 sat=4.59 ffBase=35.0% ffDelta=4.6% ffPre=39.6% ffAct=Y overErr=0.00 throttle=39.6% throttleRaw=39.6% throttleFilt=39.6% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211551.021 [SPD][STATUS] source=hall driver=READY speed=2.39km/h 0.66m/s rpm=282.2 hall=0b100 ageUs=7139 periodUs=8859 ok=20724 invState=535060 invJump=0 isr=555785 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}"
+      ],
+      "esp32_logs_after_hold": [
+        "1772211552.677 [PI][STATUS] driver=READY lastFrame=8ms verFlags=0x22 steer=30 speedCmd=0.80m/s brake=0 estop=N drive=Y ok=469 crcErr=0 malformed=0 verErr=0",
+        "1772211552.741 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.80m/s target=0.80m/s speedRaw=0.64m/s speedFilt=0.63m/s err=0.17m/s p=1.66 i=3.26 d=0.00 unsat=4.92 sat=4.92 ffBase=35.0% ffDelta=4.9% ffPre=39.9% ffAct=Y overErr=0.00 throttle=39.9% throttleRaw=39.9% throttleFilt=39.9% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211552.841 [SPD][STATUS] source=hall driver=READY speed=2.38km/h 0.66m/s rpm=280.3 hall=0b001 ageUs=6463 periodUs=8919 ok=20918 invState=535060 invJump=0 isr=555979 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}"
+      ]
+    },
+    {
+      "step": "speed_1_60",
+      "hold_s": 2.0,
+      "snapshot": {
+        "ts": 1772211555.7996666,
+        "desired": {
+          "drive_enabled": true,
+          "estop": false,
+          "steer_pct": 30,
+          "speed_mps": 1.6,
+          "brake_pct": 0,
+          "max_speed_mps": 12.0
+        },
+        "telemetry": {
+          "status_flags": 25,
+          "ready": true,
+          "estop_active": false,
+          "failsafe_active": false,
+          "pi_fresh": true,
+          "control_source": "PI",
+          "overspeed_active": false,
+          "speed_mps": 1.3,
+          "steer_deg": 10.11,
+          "brake_applied_pct": 0,
+          "raw_speed_centi_mps": 130,
+          "raw_steer_centi_deg": 1011,
+          "rx_monotonic_s": 6043.780762567
+        },
+        "stats": {
+          "tx_frames_ok": 626,
+          "tx_errors": 0,
+          "rx_frames_ok": 1245,
+          "rx_crc_errors": 0,
+          "rx_parse_drops": 0
+        }
+      },
+      "esp32_logs_immediate": [
+        "1772211553.005 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.80m/s target=0.80m/s speedRaw=0.55m/s speedFilt=0.58m/s err=0.22m/s p=2.18 i=3.35 d=0.00 unsat=5.53 sat=5.53 ffBase=35.0% ffDelta=5.5% ffPre=40.5% ffAct=Y overErr=0.00 throttle=40.5% throttleRaw=40.5% throttleFilt=40.5% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211553.026 [PI][STATUS] driver=READY lastFrame=5ms verFlags=0x22 steer=30 speedCmd=0.80m/s brake=0 estop=N drive=Y ok=486 crcErr=0 malformed=0 verErr=0",
+        "1772211553.047 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.80m/s target=0.80m/s speedRaw=0.56m/s speedFilt=0.57m/s err=0.23m/s p=2.26 i=3.37 d=0.00 unsat=5.62 sat=5.62 ffBase=35.0% ffDelta=5.6% ffPre=40.6% ffAct=Y overErr=0.00 throttle=40.6% throttleRaw=40.6% throttleFilt=40.6% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211553.105 [SPD][STATUS] source=hall driver=READY speed=2.03km/h 0.56m/s rpm=239.3 hall=0b010 ageUs=8816 periodUs=10447 ok=20944 invState=535060 invJump=0 isr=556005 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211553.259 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=1.60m/s target=1.24m/s speedRaw=0.96m/s speedFilt=0.83m/s err=0.42m/s p=4.17 i=3.55 d=0.00 unsat=7.72 sat=7.72 ffBase=37.8% ffDelta=7.7% ffPre=45.5% ffAct=Y overErr=0.00 throttle=45.5% throttleRaw=45.5% throttleFilt=45.5% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211553.355 [SPD][STATUS] source=hall driver=READY speed=4.58km/h 1.27m/s rpm=539.7 hall=0b001 ageUs=1653 periodUs=4632 ok=20984 invState=535060 invJump=0 isr=556045 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}"
+      ],
+      "esp32_logs_after_hold": [
+        "1772211555.524 [PI][STATUS] driver=READY lastFrame=8ms verFlags=0x22 steer=30 speedCmd=1.60m/s brake=0 estop=N drive=Y ok=611 crcErr=0 malformed=0 verErr=0",
+        "1772211555.603 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=1.60m/s target=1.60m/s speedRaw=1.55m/s speedFilt=1.44m/s err=0.16m/s p=1.57 i=4.77 d=0.00 unsat=6.34 sat=6.34 ffBase=40.0% ffDelta=6.3% ffPre=46.3% ffAct=Y overErr=0.00 throttle=46.3% throttleRaw=46.3% throttleFilt=46.3% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211555.696 [SPD][STATUS] source=hall driver=READY speed=5.12km/h 1.42m/s rpm=603.6 hall=0b100 ageUs=3986 periodUs=4142 ok=21516 invState=537341 invJump=0 isr=558858 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}"
+      ]
+    },
+    {
+      "step": "brake_40",
+      "hold_s": 2.0,
+      "snapshot": {
+        "ts": 1772211558.600012,
+        "desired": {
+          "drive_enabled": true,
+          "estop": false,
+          "steer_pct": 30,
+          "speed_mps": 1.6,
+          "brake_pct": 40,
+          "max_speed_mps": 12.0
+        },
+        "telemetry": {
+          "status_flags": 9,
+          "ready": true,
+          "estop_active": false,
+          "failsafe_active": false,
+          "pi_fresh": true,
+          "control_source": "NONE",
+          "overspeed_active": false,
+          "speed_mps": 0.0,
+          "steer_deg": 10.11,
+          "brake_applied_pct": 40,
+          "raw_speed_centi_mps": 0,
+          "raw_steer_centi_deg": 1011,
+          "rx_monotonic_s": 6046.592503965
+        },
+        "stats": {
+          "tx_frames_ok": 766,
+          "tx_errors": 0,
+          "rx_frames_ok": 1526,
+          "rx_crc_errors": 0,
+          "rx_parse_drops": 0
+        }
+      },
+      "esp32_logs_immediate": [
+        "1772211555.873 [SPID] state{init=Y en=Y fb=N failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211555.883 [PI][STATUS] driver=READY lastFrame=8ms verFlags=0x22 steer=30 speedCmd=1.60m/s brake=40 estop=N drive=Y ok=629 crcErr=0 malformed=0 verErr=0",
+        "1772211555.904 [SPID] state{init=Y en=Y fb=N failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211555.963 [SPD][STATUS] source=hall driver=READY speed=3.61km/h 1.00m/s rpm=425.2 hall=0b010 ageUs=2964 periodUs=5880 ok=21574 invState=537341 invJump=0 isr=558916 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211556.118 [SPID] state{init=Y en=Y fb=N failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211556.214 [SPD][STATUS] source=hall driver=READY speed=1.77km/h 0.49m/s rpm=208.9 hall=0b101 ageUs=1245 periodUs=11966 ok=21613 invState=537341 invJump=0 isr=558955 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}"
+      ],
+      "esp32_logs_after_hold": [
+        "1772211558.281 [PI][STATUS] driver=READY lastFrame=6ms verFlags=0x22 steer=30 speedCmd=1.60m/s brake=40 estop=N drive=Y ok=749 crcErr=0 malformed=0 verErr=0",
+        "1772211558.296 [SPD][STATUS] source=hall driver=READY speed=0.00km/h 0.00m/s rpm=0.0 hall=0b001 ageUs=1736895 periodUs=85674 ok=21626 invState=537341 invJump=0 isr=558968 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211558.460 [SPID] state{init=Y en=Y fb=N failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211558.557 [SPD][STATUS] source=hall driver=READY speed=0.00km/h 0.00m/s rpm=0.0 hall=0b001 ageUs=2000501 periodUs=85674 ok=21626 invState=537341 invJump=0 isr=558968 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}"
+      ]
+    },
+    {
+      "step": "brake_0",
+      "hold_s": 1.5,
+      "snapshot": {
+        "ts": 1772211560.900346,
+        "desired": {
+          "drive_enabled": true,
+          "estop": false,
+          "steer_pct": 30,
+          "speed_mps": 1.6,
+          "brake_pct": 0,
+          "max_speed_mps": 12.0
+        },
+        "telemetry": {
+          "status_flags": 25,
+          "ready": true,
+          "estop_active": false,
+          "failsafe_active": false,
+          "pi_fresh": true,
+          "control_source": "PI",
+          "overspeed_active": false,
+          "speed_mps": 1.28,
+          "steer_deg": 10.11,
+          "brake_applied_pct": 0,
+          "raw_speed_centi_mps": 128,
+          "raw_steer_centi_deg": 1011,
+          "rx_monotonic_s": 6048.902188154
+        },
+        "stats": {
+          "tx_frames_ok": 881,
+          "tx_errors": 0,
+          "rx_frames_ok": 1757,
+          "rx_crc_errors": 0,
+          "rx_parse_drops": 0
+        }
+      },
+      "esp32_logs_immediate": [
+        "1772211558.621 [PI][STATUS] driver=READY lastFrame=7ms verFlags=0x22 steer=30 speedCmd=1.60m/s brake=40 estop=N drive=Y ok=766 crcErr=0 malformed=0 verErr=0",
+        "1772211558.642 [SPID] state{init=Y en=Y fb=N failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211558.720 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=1.60m/s target=0.13m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.13m/s p=1.28 i=0.01 d=0.00 unsat=1.29 sat=1.29 ffBase=30.8% ffDelta=1.3% ffPre=32.1% ffAct=Y overErr=0.00 throttle=1.6% throttleRaw=32.1% throttleFilt=1.6% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=1135 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211558.818 [SPD][STATUS] source=hall driver=READY speed=0.00km/h 0.00m/s rpm=0.0 hall=0b001 ageUs=2260711 periodUs=85674 ok=21626 invState=537342 invJump=0 isr=558969 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211558.987 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=1.60m/s target=0.70m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.70m/s p=7.02 i=0.27 d=0.00 unsat=7.29 sat=7.29 ffBase=34.4% ffDelta=7.3% ffPre=41.7% ffAct=Y overErr=0.00 throttle=10.2% throttleRaw=41.7% throttleFilt=10.2% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=848 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}"
+      ],
+      "esp32_logs_after_hold": [
+        "1772211560.585 [PI][STATUS] driver=READY lastFrame=7ms verFlags=0x22 steer=30 speedCmd=1.60m/s brake=0 estop=N drive=Y ok=864 crcErr=0 malformed=0 verErr=0",
+        "1772211560.636 [SPD][STATUS] source=hall driver=READY speed=5.48km/h 1.52m/s rpm=645.8 hall=0b110 ageUs=838 periodUs=3871 ok=21743 invState=537342 invJump=0 isr=559086 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211560.798 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=1.60m/s target=1.60m/s speedRaw=1.54m/s speedFilt=1.40m/s err=0.20m/s p=2.00 i=4.04 d=0.00 unsat=6.05 sat=6.05 ffBase=40.0% ffDelta=6.0% ffPre=46.0% ffAct=Y overErr=0.00 throttle=46.0% throttleRaw=46.0% throttleFilt=46.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211560.899 [SPD][STATUS] source=hall driver=READY speed=4.63km/h 1.29m/s rpm=546.2 hall=0b010 ageUs=2264 periodUs=4577 ok=21802 invState=537342 invJump=0 isr=559145 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}"
+      ]
+    },
+    {
+      "step": "steer_-35",
+      "hold_s": 1.5,
+      "snapshot": {
+        "ts": 1772211563.200812,
+        "desired": {
+          "drive_enabled": true,
+          "estop": false,
+          "steer_pct": -35,
+          "speed_mps": 1.6,
+          "brake_pct": 0,
+          "max_speed_mps": 12.0
+        },
+        "telemetry": {
+          "status_flags": 25,
+          "ready": true,
+          "estop_active": false,
+          "failsafe_active": false,
+          "pi_fresh": true,
+          "control_source": "PI",
+          "overspeed_active": false,
+          "speed_mps": 1.37,
+          "steer_deg": -15.12,
+          "brake_applied_pct": 0,
+          "raw_speed_centi_mps": 137,
+          "raw_steer_centi_deg": -1512,
+          "rx_monotonic_s": 6051.21178338
+        },
+        "stats": {
+          "tx_frames_ok": 996,
+          "tx_errors": 0,
+          "rx_frames_ok": 1988,
+          "rx_crc_errors": 0,
+          "rx_parse_drops": 0
+        }
+      },
+      "esp32_logs_immediate": [
+        "1772211560.957 [PI][STATUS] driver=READY lastFrame=7ms verFlags=0x22 steer=-35 speedCmd=1.60m/s brake=0 estop=N drive=Y ok=883 crcErr=0 malformed=0 verErr=0",
+        "1772211560.978 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=1.60m/s target=1.60m/s speedRaw=1.32m/s speedFilt=1.38m/s err=0.22m/s p=2.21 i=4.13 d=0.00 unsat=6.34 sat=6.34 ffBase=40.0% ffDelta=6.3% ffPre=46.3% ffAct=Y overErr=0.00 throttle=46.3% throttleRaw=46.3% throttleFilt=46.3% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211561.069 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=1.60m/s target=1.60m/s speedRaw=1.56m/s speedFilt=1.46m/s err=0.14m/s p=1.43 i=4.16 d=0.00 unsat=5.59 sat=5.59 ffBase=40.0% ffDelta=5.6% ffPre=45.6% ffAct=Y overErr=0.00 throttle=45.6% throttleRaw=45.6% throttleFilt=45.6% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211561.160 [SPD][STATUS] source=hall driver=READY speed=4.97km/h 1.38m/s rpm=585.8 hall=0b100 ageUs=2973 periodUs=4268 ok=21866 invState=542407 invJump=0 isr=564274 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211561.318 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=1.60m/s target=1.60m/s speedRaw=1.25m/s speedFilt=1.34m/s err=0.26m/s p=2.63 i=4.28 d=0.00 unsat=6.91 sat=6.91 ffBase=40.0% ffDelta=6.9% ffPre=46.9% ffAct=Y overErr=0.00 throttle=46.9% throttleRaw=46.9% throttleFilt=46.9% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}"
+      ],
+      "esp32_logs_after_hold": [
+        "1772211562.889 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=1.60m/s target=1.60m/s speedRaw=1.49m/s speedFilt=1.41m/s err=0.19m/s p=1.92 i=5.07 d=0.00 unsat=6.99 sat=6.99 ffBase=40.0% ffDelta=7.0% ffPre=47.0% ffAct=Y overErr=0.00 throttle=47.0% throttleRaw=47.0% throttleFilt=47.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211562.906 [PI][STATUS] driver=READY lastFrame=16ms verFlags=0x22 steer=-35 speedCmd=1.60m/s brake=0 estop=N drive=Y ok=980 crcErr=0 malformed=0 verErr=0",
+        "1772211562.982 [SPD][STATUS] source=hall driver=READY speed=5.36km/h 1.49m/s rpm=631.6 hall=0b001 ageUs=4215 periodUs=3958 ok=22282 invState=542408 invJump=0 isr=564691 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211563.142 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=1.60m/s target=1.60m/s speedRaw=1.49m/s speedFilt=1.39m/s err=0.21m/s p=2.05 i=5.18 d=0.00 unsat=7.23 sat=7.23 ffBase=40.0% ffDelta=7.2% ffPre=47.2% ffAct=Y overErr=0.00 throttle=47.2% throttleRaw=47.2% throttleFilt=47.2% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}"
+      ]
+    },
+    {
+      "step": "speed_0_60",
+      "hold_s": 1.5,
+      "snapshot": {
+        "ts": 1772211565.501161,
+        "desired": {
+          "drive_enabled": true,
+          "estop": false,
+          "steer_pct": -35,
+          "speed_mps": 0.6,
+          "brake_pct": 0,
+          "max_speed_mps": 12.0
+        },
+        "telemetry": {
+          "status_flags": 25,
+          "ready": true,
+          "estop_active": false,
+          "failsafe_active": false,
+          "pi_fresh": true,
+          "control_source": "PI",
+          "overspeed_active": false,
+          "speed_mps": 0.38,
+          "steer_deg": -11.6,
+          "brake_applied_pct": 0,
+          "raw_speed_centi_mps": 38,
+          "raw_steer_centi_deg": -1160,
+          "rx_monotonic_s": 6053.521211587
+        },
+        "stats": {
+          "tx_frames_ok": 1111,
+          "tx_errors": 0,
+          "rx_frames_ok": 2219,
+          "rx_crc_errors": 0,
+          "rx_parse_drops": 0
+        }
+      },
+      "esp32_logs_immediate": [
+        "1772211563.241 [SPD][STATUS] source=hall driver=READY speed=4.81km/h 1.34m/s rpm=567.5 hall=0b011 ageUs=1494 periodUs=4405 ok=22343 invState=542408 invJump=0 isr=564752 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211563.321 [PI][STATUS] driver=READY lastFrame=7ms verFlags=0x22 steer=-35 speedCmd=0.60m/s brake=0 estop=N drive=Y ok=1001 crcErr=0 malformed=0 verErr=0",
+        "1772211563.407 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.60m/s target=1.28m/s speedRaw=1.05m/s speedFilt=1.20m/s err=0.08m/s p=0.80 i=5.24 d=0.00 unsat=6.04 sat=6.04 ffBase=38.0% ffDelta=6.0% ffPre=44.0% ffAct=Y overErr=0.00 throttle=44.0% throttleRaw=44.0% throttleFilt=44.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211563.432 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.60m/s target=1.22m/s speedRaw=0.95m/s speedFilt=1.09m/s err=0.12m/s p=1.21 i=5.24 d=0.00 unsat=6.46 sat=6.46 ffBase=37.6% ffDelta=6.5% ffPre=44.0% ffAct=Y overErr=0.00 throttle=44.0% throttleRaw=44.0% throttleFilt=44.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211563.497 [SPD][STATUS] source=hall driver=READY speed=4.05km/h 1.12m/s rpm=477.2 hall=0b001 ageUs=4318 periodUs=5239 ok=22396 invState=542408 invJump=0 isr=564805 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}"
+      ],
+      "esp32_logs_after_hold": [
+        "1772211565.233 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.60m/s target=0.60m/s speedRaw=0.38m/s speedFilt=0.39m/s err=0.21m/s p=2.10 i=0.87 d=0.00 unsat=2.97 sat=2.97 ffBase=33.7% ffDelta=3.0% ffPre=36.7% ffAct=Y overErr=0.00 throttle=36.7% throttleRaw=36.7% throttleFilt=36.7% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211565.245 [PI][STATUS] driver=READY lastFrame=6ms verFlags=0x22 steer=-35 speedCmd=0.60m/s brake=0 estop=N drive=Y ok=1097 crcErr=0 malformed=0 verErr=0",
+        "1772211565.323 [SPD][STATUS] source=hall driver=READY speed=1.55km/h 0.43m/s rpm=182.2 hall=0b110 ageUs=11258 periodUs=13719 ok=22501 invState=542416 invJump=0 isr=564918 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211565.484 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.60m/s target=0.60m/s speedRaw=0.28m/s speedFilt=0.32m/s err=0.28m/s p=2.83 i=0.99 d=0.00 unsat=3.82 sat=3.82 ffBase=33.7% ffDelta=3.8% ffPre=37.6% ffAct=Y overErr=0.00 throttle=37.6% throttleRaw=37.6% throttleFilt=37.6% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}"
+      ]
+    },
+    {
+      "step": "estop_on",
+      "hold_s": 2.0,
+      "snapshot": {
+        "ts": 1772211568.301524,
+        "desired": {
+          "drive_enabled": true,
+          "estop": true,
+          "steer_pct": -35,
+          "speed_mps": 0.6,
+          "brake_pct": 0,
+          "max_speed_mps": 12.0
+        },
+        "telemetry": {
+          "status_flags": 11,
+          "ready": true,
+          "estop_active": true,
+          "failsafe_active": false,
+          "pi_fresh": true,
+          "control_source": "NONE",
+          "overspeed_active": false,
+          "speed_mps": 0.0,
+          "steer_deg": -11.51,
+          "brake_applied_pct": 100,
+          "raw_speed_centi_mps": 0,
+          "raw_steer_centi_deg": -1151,
+          "rx_monotonic_s": 6056.28230958
+        },
+        "stats": {
+          "tx_frames_ok": 1251,
+          "tx_errors": 0,
+          "rx_frames_ok": 2495,
+          "rx_crc_errors": 0,
+          "rx_parse_drops": 0
+        }
+      },
+      "esp32_logs_immediate": [
+        "1772211565.522 [PI][STATUS] driver=READY lastFrame=8ms verFlags=0x22 steer=-35 speedCmd=0.60m/s brake=0 estop=N drive=Y ok=1111 crcErr=0 malformed=0 verErr=0",
+        "1772211565.538 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.60m/s target=0.60m/s speedRaw=0.38m/s speedFilt=0.35m/s err=0.25m/s p=2.51 i=1.02 d=0.00 unsat=3.53 sat=3.53 ffBase=33.7% ffDelta=3.5% ffPre=37.3% ffAct=Y overErr=0.00 throttle=37.3% throttleRaw=37.3% throttleFilt=37.3% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211565.575 [SPD][STATUS] source=hall driver=READY speed=1.35km/h 0.38m/s rpm=159.2 hall=0b001 ageUs=8780 periodUs=15703 ok=22516 invState=542416 invJump=0 isr=564933 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211565.738 [SPID] state{init=Y en=Y fb=N failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211565.835 [SPD][STATUS] source=hall driver=READY speed=0.40km/h 0.11m/s rpm=47.4 hall=0b101 ageUs=129281 periodUs=52751 ok=22521 invState=542416 invJump=0 isr=564938 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}"
+      ],
+      "esp32_logs_after_hold": [
+        "1772211567.977 [PI][STATUS] driver=READY lastFrame=7ms verFlags=0x23 steer=-35 speedCmd=0.60m/s brake=0 estop=Y drive=Y ok=1234 crcErr=0 malformed=0 verErr=0",
+        "1772211568.086 [SPID] state{init=Y en=Y fb=N failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211568.180 [SPD][STATUS] source=hall driver=READY speed=0.00km/h 0.00m/s rpm=0.0 hall=0b101 ageUs=2468628 periodUs=52751 ok=22521 invState=542416 invJump=0 isr=564938 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}"
+      ]
+    },
+    {
+      "step": "estop_off",
+      "hold_s": 1.5,
+      "snapshot": {
+        "ts": 1772211570.6020298,
+        "desired": {
+          "drive_enabled": true,
+          "estop": false,
+          "steer_pct": -35,
+          "speed_mps": 0.6,
+          "brake_pct": 0,
+          "max_speed_mps": 12.0
+        },
+        "telemetry": {
+          "status_flags": 25,
+          "ready": true,
+          "estop_active": false,
+          "failsafe_active": false,
+          "pi_fresh": true,
+          "control_source": "PI",
+          "overspeed_active": false,
+          "speed_mps": 0.38,
+          "steer_deg": -11.43,
+          "brake_applied_pct": 0,
+          "raw_speed_centi_mps": 38,
+          "raw_steer_centi_deg": -1143,
+          "rx_monotonic_s": 6058.592041084
+        },
+        "stats": {
+          "tx_frames_ok": 1366,
+          "tx_errors": 0,
+          "rx_frames_ok": 2726,
+          "rx_crc_errors": 0,
+          "rx_parse_drops": 0
+        }
+      },
+      "esp32_logs_immediate": [
+        "1772211568.343 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.60m/s target=0.06m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.06m/s p=0.60 i=0.00 d=0.00 unsat=0.60 sat=0.60 ffBase=0.0% ffDelta=0.6% ffPre=0.6% ffAct=N overErr=0.00 throttle=0.6% throttleRaw=0.6% throttleFilt=0.6% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=1169 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211568.365 [PI][STATUS] driver=READY lastFrame=7ms verFlags=0x22 steer=-35 speedCmd=0.60m/s brake=0 estop=N drive=Y ok=1253 crcErr=0 malformed=0 verErr=0",
+        "1772211568.380 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.60m/s target=0.13m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.13m/s p=1.26 i=0.01 d=0.00 unsat=1.27 sat=1.27 ffBase=30.8% ffDelta=1.3% ffPre=32.1% ffAct=Y overErr=0.00 throttle=1.6% throttleRaw=32.1% throttleFilt=1.6% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=1137 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211568.434 [SPD][STATUS] source=hall driver=READY speed=0.00km/h 0.00m/s rpm=0.0 hall=0b101 ageUs=2730700 periodUs=52751 ok=22521 invState=542416 invJump=0 isr=564938 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211568.600 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.60m/s target=0.57m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.57m/s p=5.73 i=0.18 d=0.00 unsat=5.91 sat=5.91 ffBase=33.6% ffDelta=5.9% ffPre=39.5% ffAct=Y overErr=0.00 throttle=8.3% throttleRaw=39.5% throttleFilt=8.3% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=913 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211568.697 [SPD][STATUS] source=hall driver=READY speed=0.00km/h 0.00m/s rpm=0.0 hall=0b101 ageUs=2988934 periodUs=52751 ok=22521 invState=542416 invJump=0 isr=564938 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}"
+      ],
+      "esp32_logs_after_hold": [
+        "1772211570.255 [SPD][STATUS] source=hall driver=READY speed=1.35km/h 0.38m/s rpm=159.7 hall=0b001 ageUs=15316 periodUs=15652 ok=22564 invState=542416 invJump=0 isr=564981 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211570.308 [PI][STATUS] driver=READY lastFrame=6ms verFlags=0x22 steer=-35 speedCmd=0.60m/s brake=0 estop=N drive=Y ok=1350 crcErr=0 malformed=0 verErr=0",
+        "1772211570.423 [SPID] state{init=Y en=Y fb=Y failsafe=N overspeed=N mode=NORMAL} targetRaw=0.60m/s target=0.60m/s speedRaw=0.37m/s speedFilt=0.41m/s err=0.19m/s p=1.90 i=1.76 d=0.00 unsat=3.66 sat=3.66 ffBase=33.7% ffDelta=3.7% ffPre=37.4% ffAct=Y overErr=0.00 throttle=37.4% throttleRaw=37.4% throttleFilt=37.4% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211570.529 [SPD][STATUS] source=hall driver=READY speed=1.52km/h 0.42m/s rpm=179.3 hall=0b011 ageUs=3584 periodUs=13945 ok=22583 invState=542416 invJump=0 isr=565000 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}"
+      ]
+    },
+    {
+      "step": "drive_off",
+      "hold_s": 1.5,
+      "snapshot": {
+        "ts": 1772211572.9024189,
+        "desired": {
+          "drive_enabled": false,
+          "estop": false,
+          "steer_pct": -35,
+          "speed_mps": 0.6,
+          "brake_pct": 0,
+          "max_speed_mps": 12.0
+        },
+        "telemetry": {
+          "status_flags": 9,
+          "ready": true,
+          "estop_active": false,
+          "failsafe_active": false,
+          "pi_fresh": true,
+          "control_source": "NONE",
+          "overspeed_active": false,
+          "speed_mps": 0.0,
+          "steer_deg": -11.43,
+          "brake_applied_pct": 0,
+          "raw_speed_centi_mps": 0,
+          "raw_steer_centi_deg": -1143,
+          "rx_monotonic_s": 6060.90174218
+        },
+        "stats": {
+          "tx_frames_ok": 1481,
+          "tx_errors": 0,
+          "rx_frames_ok": 2957,
+          "rx_crc_errors": 0,
+          "rx_parse_drops": 0
+        }
+      },
+      "esp32_logs_immediate": [
+        "1772211570.691 [SPID] state{init=Y en=Y fb=N failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211570.706 [PI][STATUS] driver=READY lastFrame=9ms verFlags=0x20 steer=-35 speedCmd=0.60m/s brake=0 estop=N drive=N ok=1370 crcErr=0 malformed=0 verErr=0",
+        "1772211570.723 [SPID] state{init=Y en=Y fb=N failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211570.775 [SPD][STATUS] source=hall driver=READY speed=0.80km/h 0.22m/s rpm=94.7 hall=0b011 ageUs=51180 periodUs=26403 ok=22595 invState=542416 invJump=0 isr=565012 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211570.939 [SPID] state{init=Y en=Y fb=N failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211571.037 [SPD][STATUS] source=hall driver=READY speed=0.58km/h 0.16m/s rpm=68.0 hall=0b110 ageUs=163920 periodUs=36761 ok=22597 invState=542416 invJump=0 isr=565014 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}"
+      ],
+      "esp32_logs_after_hold": [
+        "1772211572.595 [SPD][STATUS] source=hall driver=READY speed=0.00km/h 0.00m/s rpm=0.0 hall=0b110 ageUs=1724116 periodUs=36761 ok=22597 invState=542416 invJump=0 isr=565014 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211572.680 [PI][STATUS] driver=READY lastFrame=5ms verFlags=0x20 steer=-35 speedCmd=0.60m/s brake=0 estop=N drive=N ok=1469 crcErr=0 malformed=0 verErr=0",
+        "1772211572.766 [SPID] state{init=Y en=Y fb=N failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211572.869 [SPD][STATUS] source=hall driver=READY speed=0.00km/h 0.00m/s rpm=0.0 hall=0b110 ageUs=1983809 periodUs=36761 ok=22597 invState=542416 invJump=0 isr=565014 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}"
+      ]
+    },
+    {
+      "step": "safe_reset",
+      "hold_s": 1.0,
+      "snapshot": {
+        "ts": 1772211574.7027745,
+        "desired": {
+          "drive_enabled": false,
+          "estop": false,
+          "steer_pct": 0,
+          "speed_mps": 0.0,
+          "brake_pct": 0,
+          "max_speed_mps": 12.0
+        },
+        "telemetry": {
+          "status_flags": 9,
+          "ready": true,
+          "estop_active": false,
+          "failsafe_active": false,
+          "pi_fresh": true,
+          "control_source": "NONE",
+          "overspeed_active": false,
+          "speed_mps": 0.0,
+          "steer_deg": -0.35,
+          "brake_applied_pct": 0,
+          "raw_speed_centi_mps": 0,
+          "raw_steer_centi_deg": -35,
+          "rx_monotonic_s": 6062.709262271
+        },
+        "stats": {
+          "tx_frames_ok": 1571,
+          "tx_errors": 0,
+          "rx_frames_ok": 3138,
+          "rx_crc_errors": 0,
+          "rx_parse_drops": 0
+        }
+      },
+      "esp32_logs_immediate": [
+        "1772211572.944 [PI][STATUS] driver=READY lastFrame=10ms verFlags=0x20 steer=0 speedCmd=0.00m/s brake=0 estop=N drive=N ok=1482 crcErr=0 malformed=0 verErr=0",
+        "1772211572.970 [SPID] state{init=Y en=Y fb=N failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211573.017 [SPID] state{init=Y en=Y fb=N failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211573.116 [SPD][STATUS] source=hall driver=READY speed=0.00km/h 0.00m/s rpm=0.0 hall=0b110 ageUs=2243746 periodUs=36761 ok=22597 invState=545233 invJump=0 isr=567831 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211573.281 [SPID] state{init=Y en=Y fb=N failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}"
+      ],
+      "esp32_logs_after_hold": [
+        "1772211574.375 [PI][STATUS] driver=READY lastFrame=5ms verFlags=0x20 steer=0 speedCmd=0.00m/s brake=0 estop=N drive=N ok=1554 crcErr=0 malformed=0 verErr=0",
+        "1772211574.414 [SPD][STATUS] source=hall driver=READY speed=0.00km/h 0.00m/s rpm=0.0 hall=0b110 ageUs=3543718 periodUs=36761 ok=22597 invState=546799 invJump=0 isr=569397 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}",
+        "1772211574.582 [SPID] state{init=Y en=Y fb=N failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+        "1772211574.675 [SPD][STATUS] source=hall driver=READY speed=0.00km/h 0.00m/s rpm=0.0 hall=0b110 ageUs=3804088 periodUs=36761 ok=22597 invState=546799 invJump=0 isr=569397 cfg{pins=26/27/14 low=Y poles=8 red=10.00 wheelM=0.450}"
+      ]
+    }
+  ],
+  "final_snapshot": {
+    "ts": 1772211575.8533978,
+    "desired": {
+      "drive_enabled": false,
+      "estop": false,
+      "steer_pct": 0,
+      "speed_mps": 0.0,
+      "brake_pct": 0,
+      "max_speed_mps": 12.0
+    },
+    "telemetry": {
+      "status_flags": 9,
+      "ready": true,
+      "estop_active": false,
+      "failsafe_active": false,
+      "pi_fresh": true,
+      "control_source": "NONE",
+      "overspeed_active": false,
+      "speed_mps": 0.0,
+      "steer_deg": -0.35,
+      "brake_applied_pct": 0,
+      "raw_speed_centi_mps": 0,
+      "raw_steer_centi_deg": -35,
+      "rx_monotonic_s": 6063.864072143
+    },
+    "stats": {
+      "tx_frames_ok": 1628,
+      "tx_errors": 0,
+      "rx_frames_ok": 3253,
+      "rx_crc_errors": 0,
+      "rx_parse_drops": 0
+    }
+  },
+  "cleanup_logs": [
+    "1772211574.718 [SPD][STREAM] OFF",
+    "1772211574.844 [SPID] state{init=Y en=Y fb=N failsafe=N overspeed=N mode=NORMAL} targetRaw=0.00m/s target=0.00m/s speedRaw=0.00m/s speedFilt=0.00m/s err=0.00m/s p=0.00 i=0.00 d=0.00 unsat=0.00 sat=0.00 ffBase=0.0% ffDelta=0.0% ffPre=0.0% ffAct=N overErr=0.00 throttle=0.0% throttleRaw=0.0% throttleFilt=0.0% brake=0.0% brakeRaw=0.0% brakeFilt=0.0% sat=N iclamp=N launch=N launchMs=0 hold=N holdMs=0 tune{kp=10.000 ki=2.000 kd=0.000} cfg{max=4.17m/s ramp=2.00m/s2 ilim=100.00 db=0.050m/s tmin=90.0% thsup=30.0 thsdown=45.0 minspd=0.35m/s lwin=1200ms ff{en=Y b0=30.0 bmax=56.0 du=38.0 dd=45.0 min=0.10m/s} flgr=1800ms iunw=0.35 dfhz=3.00 cap=30.0% hys=0.30m/s brsu=35.0 brsd=55.0 brh=200ms brdb=3.0%}",
+    "1772211574.879 [SPID][STREAM] OFF",
+    "1772211575.097 [DRIVE][LOG][PID] OFF",
+    "1772211575.295 [DRIVE][LOG] OFF",
+    "1772211575.338 [PI][STATUS] driver=READY lastFrame=4ms verFlags=0x20 steer=0 speedCmd=0.00m/s brake=0 estop=N drive=N ok=1602 crcErr=0 malformed=0 verErr=0"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "rows": [
+    {
+      "label": "to_1_first",
+      "target": 1.0,
+      "max": 0.98,
+      "avg": 0.543,
+      "last": 0.8,
+      "reached_0_8": true,
+      "failsafe_samples": 0,
+      "samples": 50
+    },
+    {
+      "label": "to_0",
+      "target": 0.0,
+      "max": 0.78,
+      "avg": 0.0698,
+      "last": 0.0,
+      "reached_0_8": null,
+      "failsafe_samples": 0,
+      "samples": 50
+    },
+    {
+      "label": "to_1_second",
+      "target": 1.0,
+      "max": 0.92,
+      "avg": 0.5518,
+      "last": 0.91,
+      "reached_0_8": true,
+      "failsafe_samples": 0,
+      "samples": 50
+    }
+  ],
+  "stats": {
+    "tx_ok": 826,
+    "tx_err": 0,
+    "rx_ok": 1646,
+    "rx_crc": 0,
+    "rx_drop": 0
+  }
+}

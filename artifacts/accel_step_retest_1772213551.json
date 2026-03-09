@@ -1,0 +1,71 @@
+{
+  "rows": [
+    {
+      "label": "to_1_first",
+      "target": 1.0,
+      "max": 0.92,
+      "avg": 0.5488,
+      "last": 0.91,
+      "reached_0_8": true,
+      "failsafe_samples": 0,
+      "brake_max": 0,
+      "source_hist": {
+        "PI": 50
+      },
+      "pi_fresh_ratio": 1.0,
+      "samples": 50
+    },
+    {
+      "label": "to_0",
+      "target": 0.0,
+      "max": 0.89,
+      "avg": 0.0826,
+      "last": 0.0,
+      "reached_0_8": null,
+      "failsafe_samples": 0,
+      "brake_max": 6,
+      "source_hist": {
+        "PI": 50
+      },
+      "pi_fresh_ratio": 1.0,
+      "samples": 50
+    },
+    {
+      "label": "to_1_second",
+      "target": 1.0,
+      "max": 1.01,
+      "avg": 0.5504,
+      "last": 0.78,
+      "reached_0_8": true,
+      "failsafe_samples": 0,
+      "brake_max": 0,
+      "source_hist": {
+        "PI": 50
+      },
+      "pi_fresh_ratio": 1.0,
+      "samples": 50
+    }
+  ],
+  "stats": {
+    "tx_ok": 826,
+    "tx_err": 0,
+    "rx_ok": 1646,
+    "rx_crc": 0,
+    "rx_drop": 0
+  },
+  "final_tlm": {
+    "status_flags": 25,
+    "ready": true,
+    "estop_active": false,
+    "failsafe_active": false,
+    "pi_fresh": true,
+    "control_source": "PI",
+    "overspeed_active": false,
+    "speed_mps": 0.95,
+    "steer_deg": 0.0,
+    "brake_applied_pct": 0,
+    "raw_speed_centi_mps": 95,
+    "raw_steer_centi_deg": 0,
+    "rx_monotonic_s": 8056.168918971
+  }
+}

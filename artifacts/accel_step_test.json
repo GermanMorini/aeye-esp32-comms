@@ -1,0 +1,1133 @@
+{
+  "started_ts": 1772212022.7691174,
+  "phases": [
+    {
+      "summary": {
+        "name": "to_1_first",
+        "target_mps": 1.0,
+        "sample_count": 50,
+        "valid_speed_count": 50,
+        "speed_min": 0.0,
+        "speed_max": 0.98,
+        "speed_avg": 0.5524,
+        "speed_last": 0.98,
+        "source_last": "PI",
+        "pi_fresh_ratio": 1.0,
+        "reached_0_8_mps": true,
+        "reached_0_6_mps": true
+      },
+      "samples": [
+        {
+          "t_rel": 0.0004897117614746094,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 0.10057210922241211,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 0.20064926147460938,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 0.30072021484375,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 0.4007914066314697,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 0.5008642673492432,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 0.6009361743927002,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 0.7010068893432617,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 0.8010783195495605,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 0.9011502265930176,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 1.0012238025665283,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 1.1012954711914062,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 1.2013664245605469,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 1.301436185836792,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 1.401535987854004,
+          "speed_mps": 0.34,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 1.5016088485717773,
+          "speed_mps": 0.44,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 1.601682186126709,
+          "speed_mps": 0.82,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 1.7017557621002197,
+          "speed_mps": 0.79,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 1.801828145980835,
+          "speed_mps": 0.93,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 1.901900053024292,
+          "speed_mps": 0.78,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 2.0019729137420654,
+          "speed_mps": 0.78,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 2.1020452976226807,
+          "speed_mps": 0.67,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 2.2021169662475586,
+          "speed_mps": 0.72,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 2.302187442779541,
+          "speed_mps": 0.83,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 2.402259349822998,
+          "speed_mps": 0.74,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 2.5023322105407715,
+          "speed_mps": 0.74,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 2.602404832839966,
+          "speed_mps": 0.79,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 2.7025580406188965,
+          "speed_mps": 0.73,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 2.8026320934295654,
+          "speed_mps": 0.73,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 2.902707099914551,
+          "speed_mps": 0.82,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 3.0027835369110107,
+          "speed_mps": 0.78,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 3.102858543395996,
+          "speed_mps": 0.75,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 3.2029314041137695,
+          "speed_mps": 0.76,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 3.303009271621704,
+          "speed_mps": 0.82,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 3.4031004905700684,
+          "speed_mps": 0.77,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 3.5031821727752686,
+          "speed_mps": 0.81,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 3.6032609939575195,
+          "speed_mps": 0.81,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 3.7033424377441406,
+          "speed_mps": 0.86,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 3.8034212589263916,
+          "speed_mps": 0.77,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 3.9035022258758545,
+          "speed_mps": 0.89,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 4.003583192825317,
+          "speed_mps": 0.76,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 4.103672027587891,
+          "speed_mps": 0.81,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 4.20375919342041,
+          "speed_mps": 0.77,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 4.303845643997192,
+          "speed_mps": 0.8,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 4.403933048248291,
+          "speed_mps": 0.71,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 4.504019737243652,
+          "speed_mps": 0.8,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 4.604105234146118,
+          "speed_mps": 0.79,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 4.704186677932739,
+          "speed_mps": 0.79,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 4.804266929626465,
+          "speed_mps": 0.74,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 4.904346466064453,
+          "speed_mps": 0.98,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "name": "to_0",
+        "target_mps": 0.0,
+        "sample_count": 50,
+        "valid_speed_count": 50,
+        "speed_min": 0.0,
+        "speed_max": 0.73,
+        "speed_avg": 0.0784,
+        "speed_last": 0.0,
+        "source_last": "PI",
+        "pi_fresh_ratio": 1.0,
+        "tail_avg": 0.0,
+        "tail_below_0_2": true
+      },
+      "samples": [
+        {
+          "t_rel": 5.004700183868408,
+          "speed_mps": 0.73,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 5.104779243469238,
+          "speed_mps": 0.7,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 5.204859495162964,
+          "speed_mps": 0.48,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 5.304938793182373,
+          "speed_mps": 0.59,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 5.405017852783203,
+          "speed_mps": 0.36,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 5.505097389221191,
+          "speed_mps": 0.28,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 5.605177640914917,
+          "speed_mps": 0.13,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 5.705258369445801,
+          "speed_mps": 0.13,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 5.805338621139526,
+          "speed_mps": 0.13,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 5.905416965484619,
+          "speed_mps": 0.13,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 6.0054943561553955,
+          "speed_mps": 0.13,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 6.105574131011963,
+          "speed_mps": 0.13,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 6.205654144287109,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 6.305732250213623,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 6.405810832977295,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 6.505892992019653,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 6.605977773666382,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 6.706058979034424,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 6.806140184402466,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 6.9062206745147705,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 7.006302356719971,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 7.106382369995117,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 7.206463813781738,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 7.3065431118011475,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 7.406634569168091,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 7.506717681884766,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 7.606799840927124,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 7.706882476806641,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 7.8069634437561035,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 7.907045841217041,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 8.007128715515137,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 8.1072096824646,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 8.207292318344116,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 8.307372570037842,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 8.407454490661621,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 8.507535457611084,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 8.607615947723389,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 8.707720518112183,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 8.807846307754517,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 8.907928705215454,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 9.008011817932129,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 9.108094692230225,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 9.208178281784058,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 9.308260440826416,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 9.408343315124512,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 9.50842547416687,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 9.60853624343872,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 9.708617210388184,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 9.808699607849121,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 9.908780574798584,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        }
+      ]
+    },
+    {
+      "summary": {
+        "name": "to_1_second",
+        "target_mps": 1.0,
+        "sample_count": 50,
+        "valid_speed_count": 50,
+        "speed_min": 0.0,
+        "speed_max": 0.0,
+        "speed_avg": 0.0,
+        "speed_last": 0.0,
+        "source_last": "PI",
+        "pi_fresh_ratio": 1.0,
+        "reached_0_8_mps": false,
+        "reached_0_6_mps": false
+      },
+      "samples": [
+        {
+          "t_rel": 10.009087085723877,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 10.109163999557495,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 10.20927357673645,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 10.309353828430176,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 10.409433364868164,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 10.509514570236206,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 10.609596967697144,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 10.709677457809448,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 10.809784889221191,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 10.90986680984497,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 11.0099515914917,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 11.110032796859741,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 11.210115671157837,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 11.3101966381073,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 11.410304069519043,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 11.510387897491455,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 11.610503196716309,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 11.710589170455933,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 11.810674667358398,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 11.910760879516602,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 12.010845422744751,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 12.110930442810059,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 12.211013555526733,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 12.311106204986572,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 12.411191463470459,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 12.511277198791504,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 12.61136269569397,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 12.711447477340698,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 12.811531782150269,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 12.91161584854126,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 13.01170015335083,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 13.111784219741821,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 13.211896419525146,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 13.311979055404663,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 13.412094116210938,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 13.512182235717773,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 13.612269163131714,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 13.712353706359863,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 13.812437295913696,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 13.912521600723267,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 14.012604713439941,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 14.112687587738037,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 14.212769508361816,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 14.312850952148438,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 14.412962436676025,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 14.513045310974121,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 14.613129138946533,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 14.713215112686157,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 14.813329219818115,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        },
+        {
+          "t_rel": 14.913413286209106,
+          "speed_mps": 0.0,
+          "control_source": "PI",
+          "pi_fresh": true,
+          "ready": true
+        }
+      ]
+    }
+  ],
+  "final": {
+    "stats": {
+      "tx_frames_ok": 826,
+      "tx_errors": 0,
+      "rx_frames_ok": 1651,
+      "rx_crc_errors": 0,
+      "rx_parse_drops": 0
+    },
+    "telemetry": {
+      "status_flags": 25,
+      "ready": true,
+      "estop_active": false,
+      "failsafe_active": false,
+      "pi_fresh": true,
+      "control_source": "PI",
+      "overspeed_active": false,
+      "speed_mps": 0.0,
+      "steer_deg": 0.18,
+      "brake_applied_pct": 0,
+      "raw_speed_centi_mps": 0,
+      "raw_steer_centi_deg": 18,
+      "rx_monotonic_s": 6527.314409219
+    }
+  }
+}
